@@ -1,0 +1,488 @@
+:root {
+    --sky-blue: #4189DD;
+    --deep-navy: #0A2540;
+    --gold: #1df850;
+    --white: #FFFFFF;
+    --light-bg: #F4F7FA;
+    --text-dark: #0c4195;
+    --shadow: 0 12px 30px rgba(10, 37, 64, 0.12);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    color: var(--text-dark);
+    background-color: var(--light-bulue);
+    line-height: 1.6;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 16px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(10, 37, 64, 0.9);
+    backdrop-filter: blur(12px);
+    z-index: 1000;
+    color: var(--white);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo {
+    font-size: 1.4rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--white);
+    letter-spacing: 0.5px;
+}
+
+.logo i {
+    color: var(--sky-blue);
+    font-size: 1.6rem;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--white);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.btn-nav {
+    background: var(--gold);
+    color: var(--deep-navy);
+    padding: 9px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: transform 0.2s, background 0.3s;
+}
+
+.btn-nav:hover {
+    background: #e09212;
+    transform: translateY(-2px);
+}
+
+/* ================= HERO & BOOKING ================= */
+.hero {
+    position: relative;
+    min-height: 95vh;
+    background: url('/image/diyaarad.jfif') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 130px 8% 70px;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(10, 37, 64, 0.88), rgba(65, 137, 221, 0.55));
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1120px;
+    width: 100%;
+    color: var(--white);
+}
+
+.hero-content h1 {
+    font-size: 3.3rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 14px;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.hero-content p {
+    font-size: 1.15rem;
+    margin-bottom: 35px;
+    opacity: 0.95;
+    max-width: 650px;
+}
+
+/* Kaarka Tigidhada (Booking Card) */
+.booking-card {
+    background: rgba(255, 255, 255, 0.97);
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+    color: var(--text-dark);
+    border-top: 5px solid var(--sky-blue);
+}
+
+/* Sawir haddii aad ku darto gudaha Booking Card */
+.booking-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+.trip-types {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.trip-btn {
+    padding: 8px 20px;
+    border: 1.5px solid #CBD5E1;
+    background: transparent;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.trip-btn.active {
+    background: var(--sky-blue);
+    color: var(--white);
+    border-color: var(--sky-blue);
+    box-shadow: 0 4px 12px rgba(65, 137, 221, 0.35);
+}
+
+.booking-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+    gap: 16px;
+    align-items: end;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 7px;
+    color: var(--deep-navy);
+}
+
+.form-group label i {
+    color: var(--sky-blue);
+    margin-right: 5px;
+}
+
+.form-group select,
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.5px solid #CBD5E1;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    background: var(--white);
+    transition: border-color 0.3s;
+}
+
+.form-group select:focus,
+.form-group input:focus {
+    outline: none;
+    border-color: var(--sky-blue);
+}
+
+.btn-search {
+    background: var(--gold);
+    color: var(--deep-navy);
+    border: none;
+    padding: 13px 22px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+    box-shadow: 0 6px 15px rgba(245, 166, 35, 0.35);
+}
+
+.btn-search:hover {
+    background: #e09212;
+    transform: translateY(-2px);
+}
+
+/* ================= SECTIONS ================= */
+.section {
+    padding: 80px 8%;
+}
+
+.bg-light {
+    background-color: var(--light-bg);
+}
+
+.section-title {
+    font-size: 2.1rem;
+    color: var(--deep-navy);
+    margin-bottom: 40px;
+    text-align: center;
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: var(--sky-blue);
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* ================= OFFERS & XAYAYSIISMO ================= */
+.offers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px;
+}
+
+.offer-card {
+    padding: 32px;
+    border-radius: 18px;
+    color: var(--white);
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease;
+}
+
+.offer-card:hover {
+    transform: translateY(-6px);
+}
+
+/* Sawir haddii aad ku darto kaarka xayaysiiska */
+.offer-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 16px;
+}
+
+.offer-1 { background: linear-gradient(135deg, #0A2540, #4189DD); }
+.offer-2 { background: linear-gradient(135deg, #1E3A8A, #2563EB); }
+.offer-3 { background: linear-gradient(135deg, #0F172A, #334155); }
+
+.badge {
+    background: var(--gold);
+    color: var(--deep-navy);
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.offer-card h3 {
+    font-size: 1.55rem;
+    margin: 16px 0 10px;
+}
+
+.offer-card p {
+    font-size: 0.95rem;
+    margin-bottom: 22px;
+    opacity: 0.92;
+}
+
+.btn-offer {
+    display: inline-block;
+    background: var(--white);
+    color: var(--deep-navy);
+    padding: 9px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: background 0.3s, color 0.3s;
+}
+
+.btn-offer:hover {
+    background: var(--gold);
+    color: var(--deep-navy);
+}
+
+/* ================= DESTINATIONS (MAGAALOOYINKA) ================= */
+.dest-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px;
+}
+
+.dest-card {
+    background: var(--white);
+    border-radius: 18px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease;
+}
+
+.dest-card:hover {
+    transform: translateY(-8px);
+}
+
+.dest-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.dest-card:hover img {
+    transform: scale(1.05);
+}
+
+.price-tag {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: var(--gold);
+    color: var(--deep-navy);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.dest-info {
+    padding: 22px;
+}
+
+.dest-info h3 {
+    color: var(--deep-navy);
+    margin-bottom: 6px;
+}
+
+.dest-info p {
+    color: #64748B;
+    font-size: 0.92rem;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    background: var(--deep-navy);
+    color: var(--white);
+    padding: 60px 8% 25px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 35px;
+    margin-bottom: 35px;
+}
+
+.footer-box h3, .footer-box h4 {
+    margin-bottom: 16px;
+    color: var(--sky-blue);
+}
+
+.footer-box p {
+    color: #CBD5E1;
+    font-size: 0.92rem;
+    margin-bottom: 8px;
+}
+
+.footer-box ul {
+    list-style: none;
+}
+
+.footer-box ul li {
+    margin-bottom: 10px;
+}
+
+.footer-box a {
+    color: #CBD5E1;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-box a:hover {
+    color: var(--gold);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 0.88rem;
+    color: #94A3B8;
+}
+
+/* ================= MODAL (XAQIJINTA) ================= */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 37, 64, 0.75);
+    backdrop-filter: blur(5px);
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.modal-content {
+    background: var(--white);
+    padding: 38px;
+    border-radius: 20px;
+    max-width: 460px;
+    width: 90%;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+}
+
+.close-btn {
+    position: absolute;
+    top: 16px;
+    right: 22px;
+    font-size: 1.6rem;
+    cursor: pointer;
+    color: #64748B;
+}
+
+.success-icon {
+    font-size: 3.5rem;
+    color: #10B981;
+    margin-bottom: 12px;
+}
+
+.ticket-summary {
+    background: var(--light-bg);
+    padding: 18px;
+    border-radius: 12px;
+    margin: 22px 0;
+    text-align: left;
+    line-height: 1.9;
+    border-left: 4px solid var(--sky-blue);
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .nav-links { display: none; }
+    .hero-content h1 { font-size: 2.2rem; }
+    .section { padding: 55px 6%; }
+}

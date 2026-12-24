@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somali Airlines - Soomaaliya iyo Caalamka oo isku xiran</title>
+    <!-- Google Fonts -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-plane-up"></i>
+            <span>SOMALI <strong>AIRLINES</strong></span>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Bogga Hore</a></li>
+                <li><a href="#booking">Gooso Tigidh</a></li>
+                <li><a href="#offers">Xayaysiis & Qiimo-dhimis</a></li>
+                <li><a href="#destinations">Magaalooyinka</a></li>
+                <li><a href="#contact">Nala Soo Xiriir</a></li>
+            </ul>
+        </nav>
+        <a href="#booking" class="btn-nav">Hubi Duulimaadka</a>
+    </header>
+
+    <!-- Hero Section & Ticket Booking Form -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Soomaaliya iyo Caalamka oo isku xiran</h1>
+            <p>Ku duul raaxo, aad dunida , oo hel soo dhaweyn Soomaaliyeed oo heer sare ah.</p>
+
+            <!-- Ticket Application Widget -->
+            <div id="booking" class="booking-card">
+                <div class="trip-types">
+                    <button type="button" class="trip-btn active" onclick="selectTrip(this, 'Tag iyo Soo Noqosho')">Tag iyo Soo Noqosho</button>
+                    <button type="button" class="trip-btn" onclick="selectTrip(this, 'Hal Dhinac Keliya')">Hal Dhinac Keliya</button>
+                </div>
+
+                <form id="flightForm" class="booking-form">
+                    <div class="form-group">
+                        <label><i class="fa-solid fa-plane-departure"></i> Ka Baxaya</label>
+                        <select id="fromCity" required>
+                            <option value="Muqdisho (MGQ)">Muqdisho (MGQ)</option>
+                            <option value="Hargeysa (HGA)">Hargeysa (HGA)</option>
+                            <option value="Boosaaso (BSA)">Boosaaso (BSA)</option>
+                            <option value="Kismaayo (KMU)">Kismaayo (KMU)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label><i class="fa-solid fa-plane-arrival"></i> Ku Socda</label>
+                        <select id="toCity" required>
+                            <option value="Dubai (DXB)" data-price="350">Dubai (DXB) - $350</option>
+                            <option value="Istanbul (IST)" data-price="450">Istanbul (IST) - $450</option>
+                            <option value="Nairobi (NBO)" data-price="220">Nairobi (NBO) - $220</option>
+                            <option value="London (LHR)" data-price="650">London (LHR) - $650</option>
+                            <option value="Jabuuti (JIB)" data-price="180">Jabuuti (JIB) - $180</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label><i class="fa-regular fa-calendar"></i> Taariikhda Duulimaadka</label>
+                        <input type="date" id="departDate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label><i class="fa-solid fa-users"></i> Rakaabka iyo Heerka</label>
+                        <select id="passengers">
+                            <option value="1">1 Qof (Heerka Caadiga - Economy)</option>
+                            <option value="2">2 Qof (Heerka Caadiga - Economy)</option>
+                            <option value="3">3 Qof (Heerka Caadiga - Economy)</option>
+                            <option value="1.5">1 Qof (Heerka Sare - Business Class)</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-search">Codso Tigidh</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers & Ads (Xayaysiismo) -->
+    <section id="offers" class="section">
+        <h2 class="section-title">Qiimo-dhimis Gaar ah & Xayaysiismo</h2>
+        <div class="offers-grid">
+            <div class="offer-card offer-1">
+                <img src="/image/dbai.jpg" alt="">
+                <span class="badge">25% QIIMO-DHIMIS</span>
+                <h3>U Duul Dubai</h3>
+                <p>Ka faa'iidayso qiimo-dhimis gaar ah oo ka bilaabata Muqdisho iyo Hargeysa ilaa Dubai xilligan.</p>
+                <a href="#booking" class="btn-offer">Gooso Hadda</a>
+            </div>
+            <div class="offer-card offer-2">
+                <img src="/image/diyaarad.jfif" alt="">
+                <span class="badge">FURSAD GAAR AH</span>
+                <h3>Muqdisho ilaa Nairobi</h3>
+                <p>Duulimaadyo toos ah maalin walba oo ka bilaabmaya $220 oo keliya iyo alaab dheeraad ah.</p>
+                <a href="#booking" class="btn-offer">Dalbo Hadda</a>
+            </div>
+            <div class="offer-card offer-3">
+                <img src="/image/ya.jfif" alt="">
+                <span class="badge">WADDO CUSUB</span>
+                <h3>Dalxiiska Istanbul</h3>
+                <p>Sahmi magaalada taariikhiga ah ee Istanbul adigoo helaya 20% qiimo-dhimis tigidhada ah.</p>
+                <a href="#booking" class="btn-offer">Faahfaahin</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Destinations -->
+    <section id="destinations" class="section bg-light">
+        <h2 class="section-title">Magaalooyinka Ugu Caansan</h2>
+        <div class="dest-grid">
+            <div class="dest-card">
+                <img src="/image/dbai.jpg" alt="Dubai">
+                <span class="price-tag">Laga bilaabo $350</span>
+                <div class="dest-info">
+                    <h3>Dubai, Imaaraadka</h3>
+                    <p>Duulimaadyo toos ah 5 jeer toddobaadkii</p>
+                </div>
+            </div>
+            <div class="dest-card">
+                <img src="/image/ya.jfif" alt="Istanbul">
+                <span class="price-tag">Laga bilaabo $450</span>
+                <div class="dest-info">
+                    <h3>Istanbul, Turkiga</h3>
+                    <p>Duulimaadyo maalinle ah oo raaxo leh</p>
+                </div>
+            </div>
+            <div class="dest-card">
+                <img src="/image/nirobi.jfif" alt="Nairobi">
+                <span class="price-tag">Laga bilaabo $220</span>
+                <div class="dest-info">
+                    <h3>Nairobi, Kenya</h3>
+                    <p>Duulimaadyo degdeg ah oo la isku hallayn karo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Contact -->
+    <footer id="contact" class="footer">
+        <div class="footer-content">
+            <div class="footer-box">
+                <h3><i class="fa-solid fa-plane-up"></i> SOMALI AIRLINES</h3>
+                <p>Shirkaddaada duulimaadka qaranka ee isku xirta Soomaaliya, Bariga Afrika, Bariga Dhexe, iyo Yurub.</p>
+            </div>
+            <div class="footer-box">
+                <h4>Xiriir Degdeg ah</h4>
+                <ul>
+                    <li><a href="#home">Bogga Hore</a></li>
+                    <li><a href="#booking">Gooso Tigidh</a></li>
+                    <li><a href="#offers">Xayaysiisyada</a></li>
+                </ul>
+            </div>
+            <div class="footer-box">
+                <h4>Nala Soo Xiriir</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Garoonka Diyaaradaha Aadan Cadde, Muqdisho</p>
+                <p><i class="fa-solid fa-phone"></i> +252 61 1506360</p>
+                <p><i class="fa-solid fa-envelope"></i> info@somalairlines.so</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 big fun. Dhammaan Xuquuqdu Way Dhawran Tahay.</p>
+        </div>
+    </footer>
+
+    <!-- Booking Confirmation Modal -->
+    <div id="ticketModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <i class="fa-solid fa-circle-check success-icon"></i>
+            <h2>Codsiga Tigidhka waa la Xaqiijiyay!</h2>
+            <div id="ticketDetails" class="ticket-summary"></div>
+            <button onclick="closeModal()" class="btn-search">Waa Yahay</button>
+        </div>
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
